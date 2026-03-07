@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Contracts Improve LLM Cooperation"
-date:   2026-03-07 23:21:59 +00:00
+date:   2026-03-05 23:21:59 +00:00
 image: /images/contract.png
 categories: research
 author: "Nico Schiavone"
