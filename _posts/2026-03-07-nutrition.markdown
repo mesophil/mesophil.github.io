@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Nutrition"
-date:   2024-03-07 22:21:59 +00:00
+date:   2026-03-07 22:21:59 +00:00
 image: /images/nutrition.png
 categories: personal
 author: "Nico Schiavone"
